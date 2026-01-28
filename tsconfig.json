@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "moduleResolution": "node",
+    "strict": true,
+    "target": "ES2020",
+    "types": ["react", "react-native"]
+  },
+  "include": ["packages/**/*.ts", "packages/**/*.tsx", "packages/**/*.d.ts"]
+}
